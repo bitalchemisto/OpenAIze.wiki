@@ -2,8 +2,7 @@ OpenAIze provides support and services for the open source AI, open-ai. OpenAIze
 
 OpenAIze's business model is based on the following key elements:
 
-1. Open Source Software: 
-
+1. Open Source Software:
 OpenAIze offers a free version of various tools, which is developed and maintained by a community of open source contributors.
 
 2. Services and Support: 
