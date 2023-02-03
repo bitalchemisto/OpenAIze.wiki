@@ -1,5 +1,3 @@
-Our company, OpenAIze, is a leading provider of AI integration services. We specialise in helping businesses of all sizes integrate OpenAI's cutting-edge technology into their products and services. Our mission is to empower companies to unlock the full potential of AI and gain a competitive edge in their respective markets.
-
 ## Brand Positioning:
 We are the go-to experts for seamless OpenAI API integration. We help businesses harness the power of AI to drive growth, efficiency and innovation.
 
